@@ -1,0 +1,8 @@
+build/
+build-test/
+.vs/
+*.user
+*.log
+snapshots/
+PbCompressor2.vst3.zip
+shots/
